@@ -1,0 +1,35 @@
+{
+  "name": "graphql-backend-boilerplate",
+  "version": "1.0.0",
+  "description": "GraphQL Backend Boilerplate using NodeJS, Express and MongoDB",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sagar305/graphQLTodo-backend.git"
+  },
+  "keywords": [
+    "GraphQL",
+    "NodeJS",
+    "ToDo"
+  ],
+  "author": "Sagar305",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sagar305/graphQLTodo-backend/issues"
+  },
+  "homepage": "https://github.com/sagar305/graphQLTodo-backend#readme",
+  "dependencies": {
+    "apollo-server-express": "^3.13.0",
+    "dotenv": "^17.2.1",
+    "express": "^4.21.2",
+    "graphql": "^16.11.0",
+    "mongoose": "^8.18.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
